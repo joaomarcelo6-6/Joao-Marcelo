@@ -6,8 +6,7 @@
 
 #
 
-Me chamo João marcelo, tenho 16 anos e moro em Recife - PE. Atualmente curso Análise e Desenvolvimento de Sistemas . Sou apaixonado por tecnologia, curioso sobre Hardware.
- 
+O espaço é um lugar imenso e cheio de mistérios, onde planetas, estrelas, galáxias e outros corpos celestes formam um universo incrível. Nele, existem infinitas possibilidades, descobertas e belezas que despertam a curiosidade da humanidade. Mesmo com tantos avanços da ciência, ainda há muito a explorar e conhecer sobre esse universo tão fascinante. 
 #
 
 <img align="right" alt="" height="190px" src="./src/edgerunners.gif">
